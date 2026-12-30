@@ -1,0 +1,10 @@
+{
+  "name": "capy-zh-cn",
+  "version": "1.0.0",
+  "description": "Capy 中文插件：让 Capy Agent 全程使用简体中文思考与回复，并统一 Capy 术语。",
+  "extensions": {
+    "ai.capy": {
+      "hooks": "./hooks.ts"
+    }
+  }
+}
